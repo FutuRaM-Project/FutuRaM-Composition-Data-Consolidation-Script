@@ -10,16 +10,16 @@ It is applicable to different product types and the resulting waste streams. An 
 Instructions:
 1. Read the "consolidationMethod_detailedDescription" file.
 2. Check the battery example with:
-   •	Raw dataset (cf. https://doi.org/10.5281/zenodo.21259059)
-   •	Additional input files
-   •	Adapted generic script with specifications for batteries (Version A: Mass Fraction – Batteries)
-   •	Consolidated dataset (cf. https://doi.org/10.5281/zenodo.19957674)
+   - Raw dataset (cf. https://doi.org/10.5281/zenodo.21259059)
+   - Additional input files
+   - Adapted generic script with specifications for batteries (Version A: Mass Fraction – Batteries)
+   - Consolidated dataset (cf. https://doi.org/10.5281/zenodo.19957674)
 4. Download the FutuRaM Composition Data Collection Template – Product-centric Approach: https://doi.org/10.5281/zenodo.17176540
 5. Download the FutuRaM Code List Repository: https://doi.org/10.5281/zenodo.18697399
 6. Create your raw dataset in the Composition Data Collection Template
 7. Create additional input files for the data reconciliation steps
 8. Check which unit of measurement (UoM) you use in your dataset and choose the respective Jupyter notebook:
-  	•	Generic Python Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to the upper layer)
-  	•	Generic Python Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product)
+  	- Generic Python Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to the upper layer)
+   - Generic Python Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product)
 9. Adapt the Python script if necessary for your product type.
 10. Run the script step by step
