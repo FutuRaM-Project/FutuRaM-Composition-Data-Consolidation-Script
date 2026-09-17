@@ -7,7 +7,7 @@ The consolidation method is described in detail in the "consolidationMethod_deta
 The presented consolidation method is standardized and automated through usage of the Python script and therefore easily reproducible.
 It is applicable to different product types and the resulting waste streams. An example is provided for batteries.
 
-Instructions:
+## Instructions
 1. Read the "consolidationMethod_detailedDescription" file.
 2. Check the battery example with:
    - Raw dataset (cf. https://doi.org/10.5281/zenodo.21259059)
