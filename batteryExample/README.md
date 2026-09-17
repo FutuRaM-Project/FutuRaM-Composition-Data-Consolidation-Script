@@ -39,4 +39,4 @@ Battery type specific differences:
 - further harmonisation was applied to all Li rechargeable batteries in the file on zenodo:
   - batteryCellCasing: same c-p and m-c values for all Li rechargeable batteries
   - batteryCellElectrolyte: salt and solvent to all Li rechargeable batteries based on the composition of the electrolyte in battLiCO_subsub 
-  - NMC batteries with Si in anodeActiveMaterial were added manually through adjustment of the anodeActiveMaterial composition by replacing C with 10-20% Si </font size>
+  - NMC batteries with Si in anodeActiveMaterial were added manually through adjustment of the anodeActiveMaterial composition by replacing C with 10-20% Si
