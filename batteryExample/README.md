@@ -7,9 +7,9 @@ Example with:
 - Adapted generic script with specifications for batteries (Version A: Mass Fraction – Batteries)
 - Consolidated dataset (cf. https://doi.org/10.5281/zenodo.19957674)
 
-Further presentation and interpretation of the datasets in Maisel et al. (2026): A consolidated analysis of present and future battery material composition - https://doi.org/10.1016/j.est.2026.123429 
+### Further presentation and interpretation of the datasets in Maisel et al. (2026): A consolidated analysis of present and future battery material composition - https://doi.org/10.1016/j.est.2026.123429 
 
-(Value) differences between the consolidated dataset created with the Python script and the consolidated dataset on zenodo (The differences are mainly the result of further validation and extension of the consolidated dataset on zenodo.):
+### (Value) differences between the consolidated dataset created with the Python script and the consolidated dataset on zenodo (The differences are mainly the result of further validation and extension of the consolidated dataset on zenodo.):
 
 General differences:
   - graphite as m-c not e-c (C)
@@ -35,4 +35,4 @@ Battery type specific differences:
 - further harmonisation was applied to all Li rechargeable batteries in the file on zenodo:
   - batteryCellCasing: same c-p and m-c values for all Li rechargeable batteries
   - batteryCellElectrolyte: salt and solvent to all Li rechargeable batteries based on the composition of the electrolyte in battLiCO_subsub 
-  - NMC batteries with Si in anodeActiveMaterial were added manually through adjustment of the anodeActiveMaterial composition by replacing C with 10-20% Si
+  - NMC batteries with Si in anodeActiveMaterial were added manually through adjustment of the anodeActiveMaterial composition by replacing C with 10-20% Si </font size>
