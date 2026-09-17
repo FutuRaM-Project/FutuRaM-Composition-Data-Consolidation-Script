@@ -9,7 +9,7 @@ Example with:
 
 ### Further presentation and interpretation of the datasets in Maisel et al. (2026): A consolidated analysis of present and future battery material composition - https://doi.org/10.1016/j.est.2026.123429 
 
-### (Value) differences between the consolidated dataset created with the Python script and the consolidated dataset on zenodo (The differences are mainly the result of further validation and extension of the consolidated dataset on zenodo.):
+### (Value) differences between the consolidated dataset created with the Python script and the consolidated dataset on zenodo (The differences are mainly the result of further validation and extension of the consolidated dataset on zenodo.)
 
 General differences:
   - graphite as m-c not e-c (C)
