@@ -7,6 +7,10 @@ Example with:
 - Adapted generic script with specifications for batteries (Version A: Mass Fraction – Batteries)
 - Consolidated dataset (cf. https://doi.org/10.5281/zenodo.19957674)
 
+Note: The user is two times prompted on runtime:
+1) Confirm data check and screening: yes/no
+2) Decide which rowIDs to remove in data reconciliation step: here 107,207,209,214,215,580,600,615,624,31,32,34,312
+
 ### Further presentation and interpretation of the datasets in Maisel et al. (2026): A consolidated analysis of present and future battery material composition - https://doi.org/10.1016/j.est.2026.123429 
 
 ### (Value) differences between the consolidated dataset created with the Python script and the consolidated dataset on zenodo (The differences are mainly the result of further validation and extension of the consolidated dataset on zenodo.)
