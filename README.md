@@ -1,6 +1,6 @@
-# FutuRaM-Composition-Data-Consolidation-Python-Script
+# FutuRaM-Composition-Data-Consolidation-Script
 
-The provided Python scripts (Jupyter notebooks) consolidate product composition data from diverse data sources to create generic compositions for different product groups.
+The provided Jupyter notebooks consolidate product composition data from diverse data sources to create generic compositions for different product groups.
 The resulting generic product compositions contain information on elements, materials, components, and products and can serve as input parameters for material flow analyses and life cycle assessments.
 They also support resource assessment by providing improved information on stocks, flows, recoverability, and secondary raw material availability.
 The consolidation method is described in detail in the "consolidationMethod_detailedDescription" file.
@@ -19,7 +19,7 @@ It is applicable to different product types and the resulting waste streams. An 
 6. Create your raw dataset in the Composition Data Collection Template
 7. Create additional input files for the data reconciliation steps
 8. Check which unit of measurement (UoM) you use in your dataset and choose the respective Jupyter notebook:
-  	- Generic Python Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to the upper layer)
-   - Generic Python Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product)
-9. Adapt the Python script if necessary for your product type.
+  	- Generic Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to the upper layer)
+   - Generic Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product)
+9. Adapt the script if necessary for your product type.
 10. Run the script step by step
