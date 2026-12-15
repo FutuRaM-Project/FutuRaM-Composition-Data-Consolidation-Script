@@ -19,7 +19,7 @@ It is applicable to different product types and the resulting waste streams. An 
 6. Create your raw dataset in the Composition Data Collection Template
 7. Create additional input files for the data reconciliation steps
 8. Check which type of unit of measurement (UoM) you use in your dataset and choose the respective Jupyter notebook (all values in the dataset must have the same UoM):
-  	- Generic Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to the parent layer)
-   - Generic Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product)
+  	- Generic Script Version A: Mass Fraction to be used when the unit of measurement (UoM) in the raw dataset is a mass fraction like wt%, mg/kg, etc. (related to different parent layers)
+   - Generic Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product as parent layer)
 9. Adapt the script if necessary for your product type.
 10. Run the script step by step
