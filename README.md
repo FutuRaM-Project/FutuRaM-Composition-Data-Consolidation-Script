@@ -1,11 +1,11 @@
 # FutuRaM-Composition-Data-Consolidation-Script
 
-The provided Jupyter notebooks consolidate product composition data from diverse data sources to create generic compositions for different product groups.
-The resulting generic product compositions contain information on elements, materials, components, and products and can serve as input parameters for material flow analyses and life cycle assessments.
-They also support resource assessment by providing improved information on stocks, flows, recoverability, and secondary raw material availability.
-The consolidation method is described in detail in the "consolidationMethod_detailedDescription" file.
-The presented consolidation method is standardized and automated through usage of the Python script and therefore easily reproducible.
-It is applicable to different product types and the resulting waste streams. An example is provided for batteries.
+The provided Jupyter notebooks consolidate product composition data from multisource datasets to create generic compositions for different product groups.
+The script follows a defined sequence of processing steps, including procedures such as data transformation, harmonization of classification detail, statistical aggregation, data gap filling, validation, and mass balance adjustments, to derive average compositions at different layers of product structure, including components, materials and elements. Where relevant, temporal and spatial variations can also be represented. It accounts for differences in data availability, granularity and completeness while preserving the traceability of consolidated values to their underlying observations.
+The script is applicable to different product types. Its transfer to other product types requires suitable classifications, input data, and possibly adaption of the sequence to product-specific particularities. An example is provided for batteries.
+The consolidated datasets can be used as input for material flow analyses.
+
+The sequence of processing steps is described in detail in the "consolidationMethod_detailedDescription" file.
 
 ## Instructions
 1. Read the "consolidationMethod_detailedDescription" file.
@@ -23,3 +23,6 @@ It is applicable to different product types and the resulting waste streams. An 
    - Generic Script Version B: Mass Content to be used when the unit of measurement (UoM) in the raw dataset is a “density/ intensity” or mass content like kg/m², kg/MW, kg/kWh, kg/unit etc. (related to the product as parent layer)
 9. Adapt the script if necessary for your product type.
 10. Run the script step by step
+
+### Citation
+Kippert, K. (2026). FutuRaM Composition Data Consolidation Script [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25251029
