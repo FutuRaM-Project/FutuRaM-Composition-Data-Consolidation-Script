@@ -24,5 +24,5 @@ The sequence of processing steps is described in detail in the "consolidationMet
 9. Adapt the script if necessary for your product type.
 10. Run the script step by step
 
-### Citation
+## Citation
 Kippert, K. (2026). FutuRaM Composition Data Consolidation Script [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25251029
